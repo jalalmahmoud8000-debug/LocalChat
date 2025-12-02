@@ -3,7 +3,8 @@ pip
 autopep8
 
 # App
-asgiref==3.7.2
+asgiref==3.11.0
 Django==5.0.13
 sqlparse==0.4.4
 typing_extensions==4.9.0
+channels==4.3.2
